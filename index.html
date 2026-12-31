@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Naresh Kumar N, graphic designer</title>
+<meta name="description" content="Portfolio of Naresh Kumar N, senior graphic designer and video editor in Bangalore: campaigns, magazines, outdoor branding, logos and films.">
+<meta property="og:title" content="Naresh Kumar N, graphic designer">
+<meta property="og:description" content="Portfolio of Naresh Kumar N, senior graphic designer and video editor in Bangalore: campaigns, magazines, outdoor branding, logos and films.">
+<link rel="icon" href="img/portrait-crop.webp">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--wine:#3d0d1f;--deep:#2a0815;--night:#1b040c;--claret:#86173a;--sky:#c3daec;--accent:#ff8463;--paper:#f2f5f8;--ink:#260a14;
+--gut:clamp(18px,4vw,56px);--disp:"Archivo Var","Helvetica Neue",Arial,sans-serif;--body:"Source Sans Var","Noto Sans",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;color-scheme:light;background:var(--paper);color:var(--ink);font:400 18px/1.5 var(--body);overflow-x:clip}
+img,video{display:block;max-width:100%}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}
+h1,h2{font-family:var(--disp);font-weight:700;font-stretch:108%;line-height:1;letter-spacing:-.035em}
+h2{font-size:clamp(38px,5.2vw,80px)}
+h3{font-family:var(--disp);font-size:20px;font-weight:650;line-height:1.3;letter-spacing:-.01em}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--claret);outline-offset:3px}
+.wrap{padding-inline:var(--gut);max-width:1500px;margin-inline:auto}
+.band{padding-block:clamp(56px,7vw,112px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:4px 26px;border:2px solid transparent;border-radius:6px;background:var(--accent);color:var(--ink);font-weight:700;text-decoration:none;transition:transform .15s,background-color .15s,color .15s}
+.btn:hover{background:#fff;color:var(--ink)}
+.btn:active{transform:translateY(0)}
+.btn.ghost{background:none;border-color:currentColor;color:#fff}
+.btn.ghost:hover{background:#fff;border-color:#fff;color:var(--ink)}
+.acts{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:18px 48px;margin-bottom:clamp(28px,4vw,52px)}
+.head>div,.head>p{max-width:26em}
+.head p{font-size:18px;line-height:1.45}
+
+header{position:sticky;top:0;z-index:6;background:var(--night);color:#fff}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px}
+header a{text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+header .me{font-family:var(--disp);font-weight:700;letter-spacing:-.02em;font-size:20px;color:#fff;white-space:nowrap}
+header nav{display:flex;gap:clamp(14px,2.4vw,34px)}
+header nav a:hover{color:var(--accent)}
+header :focus-visible{outline-color:var(--accent)}
+
+/* hero */
+.hero{background:var(--wine);color:#fff;overflow:clip;padding-top:clamp(20px,3vh,36px)}
+#show{background:var(--paper);color:var(--ink);position:relative}
+#show :focus-visible{outline-color:var(--claret)}
+.hero :focus-visible{outline-color:var(--accent)}
+.stage0{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px clamp(24px,4vw,64px);align-items:center}
+/* portrait: nine tools pencil, wash and paint it together, then orbit behind and in front */
+.me3{--H:clamp(300px,58vh,560px);position:relative;height:var(--H);align-self:end;isolation:isolate}
+.disc{position:absolute;left:50%;bottom:-6%;height:94%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 50% 38%,#dfeaf4,#c3daec 55%,#a9c5dc);translate:-50%}
+.fig{position:absolute;z-index:50;left:50%;bottom:0;height:98%;aspect-ratio:1200/1052;transform:translateX(-49%)}
+.fig>*{position:absolute;inset:0;width:100%;height:100%}
+.fig canvas{display:none;pointer-events:none}.building .fig canvas{display:block}
+.fig img{filter:drop-shadow(0 0 22px #2a081538)}.building .fig img{filter:none}
+#again{position:absolute;right:0;top:0;z-index:80;background:var(--wine)}#again[hidden]{display:none}#again:hover{background:var(--accent)}
+.building #again{visibility:hidden}
+.tool{position:absolute;left:50%;top:50%;width:var(--t);height:var(--t);margin:calc(var(--t)/-2);z-index:60;--t:clamp(42px,7.4vh,60px);display:grid;place-items:center;background:#fff;color:var(--ink);border-radius:24%;box-shadow:0 10px 20px -8px #1b040cb0;will-change:transform}
+.tool.c{background:var(--accent)}.tool.w{background:var(--night);color:#fff;border:2px solid #fff}
+.tool svg{width:58%;height:58%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tool .f{fill:currentColor;stroke:none}
+h1{font-size:clamp(44px,min(5.9vw,11vh),96px);line-height:1;white-space:nowrap}
+h1 .l{display:block;transition:color .6s}
+h1 .l b{font-weight:inherit}
+h1 .on{color:var(--accent)}
+.pitch{font-size:clamp(18px,1.4vw,20px);line-height:1.45;max-width:31em;margin-top:22px}
+.pitch .acts{margin-top:20px}
+/* one poster, one camera move: close on the detail, glide, pull back to the whole design */
+.film{position:relative;height:clamp(480px,76vh,720px);overflow:hidden;touch-action:pan-y;user-select:none}
+.shot{position:absolute;inset:0;max-width:1500px;margin:auto;padding-inline:var(--gut)}
+.shot .words{position:absolute;left:var(--gut);top:50%;width:min(38%,560px);transform:translateY(-50%)}
+.shot h2{font-size:clamp(40px,5.6vw,88px);line-height:1}
+.shot .m{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+.shot .m>b{display:block;font-weight:inherit}
+.shot p{margin-top:18px;font-size:clamp(17px,1.4vw,20px)}
+.poster{position:absolute;left:74%;top:50%;height:84%;aspect-ratio:4/5;translate:-50% -50%;padding:0;border:0;background:none;cursor:zoom-in}
+.poster img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.bars{display:flex;gap:8px;flex:1;max-width:520px}
+.bars button{flex:1;height:44px;padding:0;border:0;background:none;position:relative}
+.bars button::before,.bars i{content:"";position:absolute;left:0;top:21px;height:2px;width:100%;background:#260a1433}
+.bars i{background:var(--ink);transform:scaleX(0);transform-origin:0 50%}
+.bars button:hover::before{background:#260a1488}.bars .past i{transform:none}
+#show .round,#show #motion{color:var(--ink);border-color:#260a1455}
+#show .round:hover,#show #motion:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.under{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
+.ctl{display:flex;gap:10px}
+#motion{justify-self:end;min-height:48px;min-width:84px;padding:2px 16px;border:2px solid #fff7;border-radius:6px;background:none;color:#fff;font-weight:600}
+#motion:hover{background:#fff;color:var(--ink)}
+.round{flex:none;width:48px;height:48px;padding:0;border:2px solid #fff7;border-radius:6px;background:none;color:#fff;display:grid;place-items:center}
+.round:disabled{opacity:.35;cursor:default}.round:not(:disabled):hover{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:3}
+
+/* films */
+.films{background:var(--deep);color:#fff}
+.films :focus-visible{outline-color:var(--accent)}
+.films h2 em{font-style:normal;color:var(--accent)}
+.screen{position:relative;width:100%;aspect-ratio:var(--ar,16/9);max-height:clamp(240px,70vh,660px);border-radius:22px;overflow:hidden;background:#000;isolation:isolate}
+.screen::before{content:"";position:absolute;inset:-40px;background:var(--bg) center/cover;filter:blur(34px) saturate(1.25) brightness(.55);z-index:-1}
+.screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+#now{margin-block:18px 20px;font-size:22px;font-weight:700;line-height:1.3}
+#now span{display:inline-block;color:var(--accent);font-weight:600}
+.reelbox{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center}
+.reel{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding:24px 12px;background:linear-gradient(90deg,#0000 0 8px,#6d3a4a 8px 19px,#0000 19px) 0 8px/28px 8px repeat-x local,linear-gradient(90deg,#0000 0 8px,#6d3a4a 8px 19px,#0000 19px) 0 calc(100% - 8px)/28px 8px repeat-x local,#000;scrollbar-width:thin}
+.reel button{display:flex;flex-direction:column;justify-content:flex-start;flex:0 0 186px;scroll-snap-align:start;padding:6px 6px 10px;border:2px solid #0000;border-radius:8px;background:none;text-align:left;line-height:1.25}
+.reel button:hover{background:#441626}
+.reel [aria-current=true]{border-color:var(--accent);background:#441626}
+.reel img{width:100%;height:112px;flex:none;object-fit:contain;background:#22060f;margin-bottom:8px}
+.reel b{display:block;font-size:16px}.reel small{font-size:14px;color:#dcc3cb}
+
+/* work */
+.jump{position:sticky;top:60px;z-index:5;background:#fff;border-bottom:1px solid #d6dee6}
+.jump .wrap{display:flex;gap:8px;overflow-x:auto;padding-block:10px;align-items:center;scrollbar-width:none}
+.jump strong{flex:none;font-family:var(--disp);font-weight:650;font-size:17px;color:var(--claret);margin-right:10px}
+.jump a{flex:none;display:inline-flex;align-items:center;min-height:42px;padding:4px 18px 2px;border-radius:6px;font-weight:600;text-decoration:none;background:var(--paper)}
+.jump a:hover{background:var(--accent)}
+.jump a[aria-current=true]{background:var(--wine);color:#fff}
+.set{scroll-margin-top:60px;overflow-x:clip}
+.c-sky{background:var(--sky);color:var(--ink)}
+.c-claret{background:var(--claret);color:#fff}
+.c-wine{background:var(--wine);color:#fff}
+.c-deep{background:var(--night);color:#fff}
+.c-paper{background:var(--paper);color:var(--ink)}
+.c-white{background:#fff;color:var(--ink)}
+.c-claret :focus-visible,.c-wine :focus-visible,.c-deep :focus-visible{outline-color:var(--accent)}
+.c-sky :focus-visible{outline-color:var(--ink)}
+.just{display:flex;flex-wrap:wrap;gap:30px 22px;align-items:flex-start}.just+.just{margin-top:34px}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.art{padding:7px;background:#fff;box-shadow:0 20px 32px -20px #000a;transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s}
+.art:hover{transform:translateY(-6px);box-shadow:0 30px 40px -20px #000b}
+.art img{width:100%;height:auto}
+.art.pad{background:#000;border:7px solid #fff;padding:0}
+.c-white .art,.c-paper .art{box-shadow:0 0 0 1px #d6dee6,0 20px 32px -22px #0008}
+.just figcaption{padding-top:12px;font-size:16px;line-height:1.3}.just b{display:block;font-size:18px}
+
+/* once, as each row arrives */
+.just figure{transition:transform .8s cubic-bezier(.16,.8,.24,1),opacity .6s;transition-delay:calc(var(--i,0)*90ms)}
+.just.pre figure{transform:translateY(56px);opacity:0}
+.just.drive figure{transition:transform 1.7s cubic-bezier(.12,.72,.16,1);transition-delay:calc(var(--i,0)*260ms)}
+.just.drive.pre figure{transform:translateX(105vw);opacity:1}
+
+/* magazine and brochures */
+.root img{width:100%;height:auto}
+.mag{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:center}
+/* flipbook: each leaf has a front and a back and turns on the spine */
+.book{position:relative;aspect-ratio:2008/1414;perspective:2400px;cursor:pointer;touch-action:pan-y;user-select:none;transition:transform .9s cubic-bezier(.5,0,.2,1)}
+.book.one{aspect-ratio:1004/1414;max-width:340px;margin-inline:auto}
+.book.shut{transform:translateX(-25%)}.book.done{transform:translateX(25%)}.book.one.shut,.book.one.done{transform:none}
+.leaf{position:absolute;top:0;left:50%;width:50%;height:100%;transform-origin:0 50%;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.5,0,.2,1)}
+.one .leaf{left:0;width:100%}
+.leaf.over{transform:rotateY(-180deg)}
+.one .leaf.over{transform:rotateY(-105deg);opacity:0;transition:transform .8s cubic-bezier(.5,0,.6,1),opacity .15s .55s}
+.face1{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#f4f1e8;overflow:hidden}
+.face1.back{transform:rotateY(180deg)}
+.root .face1 img{width:100%;height:100%;object-fit:cover}
+.face1::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0005,#0000 9%)}
+.face1.back::after{background:linear-gradient(270deg,#0005,#0000 9%)}
+.flip{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:22px}
+.flip p{margin:0!important;width:170px;text-align:center}
+.mag h3{margin-top:22px;color:var(--accent)}
+.mag p{margin-top:14px;max-width:36em}
+.mag .btn{margin-top:26px}
+.peek{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.4vw,18px);margin-top:44px}
+.peek img{box-shadow:0 14px 24px -12px #000}
+.covers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3.4vw,56px)}
+.covers img{width:100%;height:auto}
+.covers figcaption{padding-top:16px}.covers b{display:block;font-size:22px;line-height:1.2}
+.covers .btn{margin-top:14px;background:var(--ink);color:#fff}.covers .btn:hover{background:#fff;color:var(--ink)}
+
+/* about */
+.who{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:clamp(32px,6vw,100px);align-items:center}
+.who h2 em{font-style:normal;color:var(--claret)}
+.lead{font-size:clamp(21px,2.2vw,30px);line-height:1.36;margin-top:28px;max-width:28em}
+.face{justify-self:end;position:relative;width:100%;max-width:360px}
+.face img{width:100%;height:auto;aspect-ratio:1;border-radius:50% 50% 18px 18px;position:relative}
+.face::before{content:"";position:absolute;inset:0;border-radius:50% 50% 18px 18px;background:var(--accent);transform:translate(18px,18px)}
+.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;list-style:none;margin-top:clamp(48px,6vw,84px)}
+.path li{background:#fff;padding:24px;border-radius:18px}
+.path li:last-child{background:var(--wine);color:#fff}
+.path time{display:block;font-family:var(--disp);font-weight:700;letter-spacing:-.02em;font-size:28px;line-height:1;color:var(--claret);margin-bottom:14px}
+.path li:last-child time{color:var(--accent)}
+.path p{margin-top:8px}
+.kit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px;margin-top:44px}
+.kit ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:12px}
+.kit li{padding:7px 16px 5px;border:2px solid var(--wine);border-radius:6px;font-weight:600;line-height:1.3}
+
+.contact{background:var(--claret);color:#fff}
+.contact :focus-visible{outline-color:var(--accent)}
+.contact{padding-block:clamp(36px,4vw,60px)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px clamp(32px,6vw,96px);align-items:center}
+.contact h2{font-size:clamp(32px,3.6vw,52px);line-height:1.05}
+.contact h2 em{font-style:normal;color:var(--sky)}
+.contact .lead2{margin-top:10px;font-size:18px}
+.contact .mail{display:block;width:fit-content;max-width:100%;font-weight:600;font-size:clamp(19px,1.6vw,23px);line-height:1.3;padding-block:7px;overflow-wrap:anywhere;text-decoration-thickness:1px;text-underline-offset:.2em}
+.contact .mail:hover{color:var(--accent)}
+.contact .acts{margin-top:10px}
+footer{background:var(--night);color:#dcc3cb;font-size:15px}
+footer .wrap{padding-block:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+
+/* the toy stands on #spot under the hook line, and runs at one side of the screen past the hero */
+.intro{display:grid;grid-template-columns:minmax(0,1fr);gap:0 22px;align-items:end;margin-top:26px}
+.stage0{position:relative}#spot{position:absolute;left:37.5%;bottom:0;width:120px;height:clamp(120px,19vh,172px)}
+#toy{position:fixed;left:0;top:0;z-index:4;width:124px;height:200px;transform-origin:0 0;pointer-events:none;opacity:0;transition:opacity .5s;filter:drop-shadow(0 0 1px #fff)}
+#toy.in{opacity:1}
+/* only his body takes the pointer, not the empty space around him */
+#toyhit{position:absolute;left:18%;right:18%;top:30%;bottom:0;pointer-events:auto;border-radius:30px;z-index:1}
+#hello{position:fixed;left:0;top:0;z-index:7;display:inline-flex;align-items:center;gap:7px;padding:8px 13px 8px 14px;border-radius:14px;font-size:15px;font-weight:650;line-height:1.2;white-space:nowrap;text-decoration:none;color:#260a14;
+ background:linear-gradient(160deg,#ffffffc4,#ffffff8c);border:1px solid #ffffffd9;-webkit-backdrop-filter:blur(14px) saturate(1.6);backdrop-filter:blur(14px) saturate(1.6);box-shadow:inset 0 1px 0 #fff,0 10px 24px -8px #1b040c80;opacity:0;visibility:hidden;scale:.7;transform-origin:var(--tail,50%) 120%;transition:opacity .2s,scale .32s cubic-bezier(.3,1.5,.5,1),visibility .2s}
+#hello.on{opacity:1;visibility:visible;scale:1}
+#hello::after{content:"";position:absolute;top:100%;left:calc(var(--tail,50%) - 7px);width:14px;height:8px;background:#ffffffa6;clip-path:polygon(0 0,100% 0,50% 100%)}
+#hello svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;transition:transform .2s}
+#hello:hover{background:#fffffff0}#hello:hover svg{transform:translateX(3px)}#hello:focus-visible,#toyhit:focus-visible{outline-color:var(--accent)}
+#toy canvas{display:block;width:100%;height:100%}
+.intro .pitch{margin-top:0;padding-bottom:4px}
+dialog{border:0;padding:0;background:var(--night);color:#fff;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+dialog .bar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 16px}
+dialog .bar button{min-height:44px;padding:4px 20px 2px;border:2px solid #fff8;border-radius:6px;background:none;font-weight:600}
+dialog .bar button:hover{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+dialog :focus-visible{outline-color:var(--accent)}
+#stage{overflow:auto;overflow-anchor:none;overscroll-behavior:contain;padding:0 16px}
+#stage img{display:block;width:auto;height:auto;max-width:100%;max-height:var(--fit,80vh);margin:0 auto 16px;cursor:zoom-in}
+#stage img:last-child{margin-bottom:0}
+#stage.big img{width:max(min(100%,1100px),820px);max-width:none;max-height:none;cursor:zoom-out}
+dialog .bar div{display:flex;gap:10px;flex:none}
+dialog #steps[hidden]{display:none}
+
+@media(max-width:700px){
+ .intro{gap:0 16px}.intro .pitch{display:contents}.intro .pitch p{font-size:17px;line-height:1.4;align-self:center}.intro .acts{grid-column:1/-1}
+ .contact .wrap{grid-template-columns:minmax(0,1fr)}
+ .film{height:min(156vw,660px)}
+ .shot .words{top:26px;width:auto;right:var(--gut);transform:none}.shot h2{font-size:9.4vw}.shot p{margin-top:8px}
+ .poster{left:50%;top:auto;bottom:0;height:70%;translate:-50% 0}
+ .bars{gap:5px}
+}
+@media(min-width:701px){footer .wrap>span:first-child{margin-left:52px}}
+@media(max-width:900px){
+ #spot{left:4px;width:84px;height:136px}
+ .stage0{grid-template-columns:minmax(0,1fr)}.me3{--H:min(80vw,54vh)}.tool{--t:clamp(38px,11vw,58px)}
+ .mag,.who{grid-template-columns:minmax(0,1fr)}
+ .face{justify-self:start;order:-1;max-width:260px}
+ .path,.kit{grid-template-columns:minmax(0,1fr)}
+ .screen{max-height:clamp(240px,60vh,520px)}
+}
+@media(max-width:600px){
+ header a{font-size:16px}header nav{gap:16px}header .me span{display:none}header .me{font-size:23px}
+ h1{font-size:11.6vw}#motion{min-width:72px;padding-inline:10px}
+ .stage0 .acts .btn{flex:1 1 140px}
+ .reelbox{grid-template-columns:minmax(0,1fr)}.reelbox .round{display:none}.reel button{flex-basis:152px}.reel img{height:96px}
+ .covers{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(-1*var(--gut));padding:0 var(--gut) 8px;scroll-padding-inline:var(--gut)}.covers figure{flex:0 0 74%;scroll-snap-align:start}
+ .peek{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #flyers figure,#results figure{flex-basis:42%!important}#results figure:has([data-k=rsahakar]){flex-basis:100%!important}
+ .just{gap:22px 14px}.just figcaption{font-size:15px}.just b{font-size:16px}.art{padding:5px}
+ dialog .bar strong{font-size:15px;line-height:1.25;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}dialog .bar button{padding-inline:12px}
+}
+@media(max-width:360px){header .me{font-size:19px}header nav{gap:11px}header a{font-size:14px}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *{transition:none!important}
+ #motion{display:none}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="me" href="#top" aria-label="Naresh Kumar N, top of page">Naresh<span>&nbsp;Kumar N</span></a><nav aria-label="Main"><a href="#films">Films</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+
+<section class="hero">
+ <div class="wrap stage0"><div id="spot" aria-hidden="true"></div>
+  <div><h1><span class="l on" id="l0">Stop the <b>scroll.</b></span> <span class="l" id="l1">Stop the <b>traffic.</b></span></h1>
+  <div class="intro"><div class="pitch">
+   <p>I’m <b>Naresh Kumar N</b>, a senior graphic designer and video editor in Bangalore. Posts for the phone, banners for the street, and the films in between.</p>
+   <div class="acts"><a class="btn" href="#work">See the work</a><a class="btn ghost" href="#contact">Get in touch</a></div>
+  </div></div></div>
+  <div class="me3" id="me3"><div class="disc"></div><div class="fig" id="fig"><img src="img/naresh-natural.webp" id="photo" width="1200" height="1052" alt="Naresh Kumar N, smiling, in tinted glasses and a checked shirt"><canvas id="paint" width="900" height="789" aria-hidden="true"></canvas></div><button type="button" class="round" id="again" aria-label="Draw the portrait again"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.500 10a6.500 6.500 0 1 1-2-4.700M16.500 2v4.500H12"/></svg></button><span class="tool " aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 6.5 12.5 9 18h6l2.500-5.500L12 3Zm0 0v8.200M9 21h6"/><circle cx="12" cy="13" r="1.700"/></svg></span><span class="tool c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M6 3v16l4.300-4 2.700 6 2.700-1.200-2.700-5.800H19L6 3Z"/></svg></span><span class="tool " aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 2v15h15M2 7h15v15"/></svg></span><span class="tool w" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 7V4.500h14V7M12 4.500v15M9 19.500h6"/></svg></span><span class="tool " aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m13 6 5 5M15.500 8.500 18.800 5.200a2 2 0 0 0-2.900-2.900L12.500 5.600M14 7l-9 9-1.500 4.500L8 19l9-9"/></svg></span><span class="tool c" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18C4 9 20 15 20 6M4 18h9M20 6h-9"/><path class="f" d="M2 16h4v4H2zM18 4h4v4h-4z"/><circle class="f" cx="13.500" cy="18" r="1.600"/><circle class="f" cx="10.500" cy="6" r="1.600"/></svg></span><span class="tool w" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 9h18M3 15h18M7 5v4M12 5v4M17 5v4M7 15v4M12 15v4M17 15v4"/></svg></span><span class="tool " aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.800"/><circle cx="6" cy="18" r="2.800"/><path d="M8.300 7.700 20 17M8.300 16.300 20 7"/></svg></span><span class="tool c" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h6v13a3 3 0 0 1-6 0V4ZM10 8.500l4-4 4.300 4.300-9.100 9.200M14.500 13H20v6.500H7M4 9h6"/></svg></span></div>
+ </div>
+ <div id="show" role="group" aria-label="Highlights">
+  <div class="film" id="film"></div>
+  <div class="wrap under">
+   <div class="ctl"><button type="button" class="round" id="left" aria-label="Previous post"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3 6 10l7 7"/></svg></button><button type="button" class="round" id="right" aria-label="Next post"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 3 7 7-7 7"/></svg></button></div>
+   <div class="bars" id="bars"></div>
+   <button type="button" id="motion">Pause</button></div>
+ </div>
+</section>
+
+<section class="films band" id="films"><div class="wrap">
+ <div class="head"><h2>When a poster<br><em>isn’t enough.</em></h2><p>Films and motion: stage openers, results reels, campus films and greetings. Pick a frame and press play.</p></div>
+ <div class="screen" id="screen"><video id="player" controls playsinline preload="none"></video></div>
+ <p id="now" aria-live="polite"></p>
+ <div class="reelbox"><button type="button" class="round" id="rl" aria-label="Earlier films"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3 6 10l7 7"/></svg></button><div class="reel" id="list"></div><button type="button" class="round" id="rr" aria-label="More films"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 3 7 7-7 7"/></svg></button></div>
+</div></section>
+
+<div id="work">
+ <nav class="jump" aria-label="Types of work"><div class="wrap" id="jump"></div></nav>
+ <div id="sets"></div>
+</div>
+
+<div class="root" id="root">
+ <section class="c-deep band"><div class="wrap">
+  <div class="mag">
+   <div><div class="book shut" id="book" role="group" tabindex="0" aria-label="The Root 2.0, turn pages with the left and right arrow keys"></div>
+    <div class="flip"><button type="button" class="round" id="pb" aria-label="Previous page"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3 6 10l7 7"/></svg></button><p id="pn" aria-live="polite"></p><button type="button" class="round" id="pf" aria-label="Next page"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 3 7 7-7 7"/></svg></button></div></div>
+   <div><h2>A year worth<br>keeping.</h2><h3>The Root 2.0, BASE Education’s annual magazine</h3><p>The 2024-25 issue. I handled the visual direction, page design, typography and layouts, and kept it consistent from concept to final artwork. It is one of two complete editions I have designed.</p><p>The pages here include timelines, science features, Kannada and Hindi writing, a map and an event collage.</p>
+   <button class="btn" type="button" data-d="root">Read 16 pages</button></div>
+  </div>
+  <div class="peek" id="peek"></div>
+ </div></section>
+ <section class="c-sky band" id="brochures"><div class="wrap">
+  <div class="head"><h2>Pick one up.</h2><div><h3>Brochures</h3><p>Course, foundation and residential programme booklets, ready to flip through.</p></div></div>
+  <div class="covers" id="covers"></div>
+ </div></section>
+</div>
+
+<section class="band" id="about"><div class="wrap">
+ <div class="who">
+  <div><h2>8+ years of<br>deadlines.<br><em>Still smiling.</em></h2><p class="lead">I have over eight years of experience turning complicated information into clear, engaging visuals, in print and on screen, often to tight deadlines.</p></div>
+  <div class="face"><img src="img/portrait-crop.webp" width="440" height="440" alt="Naresh Kumar N, smiling, in tinted glasses and a checked shirt" loading="lazy"></div>
+ </div>
+ <ul class="path">
+  <li><time>2018 to 2021</time><h3>Designer, A1 Xerox Center</h3><p>Alongside a Bachelor of Commerce at Bangalore University.</p></li>
+  <li><time>2019</time><h3>Graphic Design Course</h3><p>Karnataka Offset Printers Association</p></li>
+  <li><time>2021 to now</time><h3>Graphic Designer, BASE Educational Services</h3><p>Branding, social campaigns, reels, motion graphics, print advertising, brochures and magazine design, plus creative coordination across centres.</p></li>
+ </ul>
+ <div class="kit">
+  <div><h3>Software</h3><ul><li>CorelDRAW</li><li>Photoshop</li><li>Illustrator</li><li>Premiere Pro</li><li>Canva</li><li>AI tools</li></ul></div>
+  <div><h3>AI work</h3><ul><li>Image generation</li><li>Illustration</li><li>Prompt design</li><li>Video generation</li><li>Thumbnails</li></ul></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+ <div><h2>Let’s make <em>people stop.</em></h2><p class="lead2">Have something to design? Write or call.</p></div>
+ <div><a class="mail" href="mailto:rohit46447@gmail.com">rohit46447@gmail.com</a><a class="mail" href="tel:+919035406354">+91 90354 06354</a>
+ <div class="acts"><button class="btn" id="copy" type="button">Copy email address</button><span id="copied" role="status"></span></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>Naresh Kumar N, Bangalore</span><span>Brand names and logos belong to their owners.</span></div></footer>
+<div id="toy"><a id="toyhit" href="https://wa.me/919035406354?text=Hi%20Naresh%2C%20I%20saw%20your%20portfolio.%20Let%27s%20connect." target="_blank" rel="noopener" aria-label="Chat with Naresh on WhatsApp"></a></div>
+<a id="hello" href="https://wa.me/919035406354?text=Hi%20Naresh%2C%20I%20saw%20your%20portfolio.%20Let%27s%20connect." target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">Let’s connect<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10.5 5.500 15 10l-4.500 4.500"/></svg></a>
+<dialog id="view" aria-labelledby="cap"><div class="bar"><strong id="cap"></strong><div><button id="zoom" type="button">Zoom in</button><button id="close" type="button">Close</button></div></div><div id="stage" tabindex="0"></div><div class="bar" id="steps"><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button></div></dialog>
+<script>
+{
+const $=i=>document.getElementById(i);
+// key: [title, note, width, height, frame style]
+const W={
+ door:['The first step','BEST campaign, Uttarahalli',1500,1500],
+ keyhole:['Every dream needs a beginning','BEST campaign, Magadi Road',1500,1497],
+ unlock:['Unlock your child’s potential','BEST campaign, Hubballi',1200,1500],
+ kwiz:['Kwiz Kutumba 2.0','Parent and child quiz',1198,1500],
+ register:['BEST registrations','Social post',1200,1500],
+ onedecision:['One decision','NEET Repeaters programme',1200,1500],
+ chosen1:['Chosen by students','Electronic City version',1201,1500],
+ aarambh25:['Aarambh 2025','Inauguration invitation',1500,1061],
+ habba:['BASE Kannada Habba','Invitation',1200,1500],
+ guru:['Guru Namana','Teachers’ Day invitation',1200,1500],
+ puja:['Saraswathi Pooja','Festival post',1200,1500],
+ rajyotsava:['Kannada Rajyotsava','Invitation',1200,1500],
+ aarambh26:['Aarambh 2026','Inauguration invitation',1500,1061],
+ btranscend:['Register now for BEST','Transcend PU College, Yelachenahalli',1600,837],
+ btumakuru:['BEST at Tumakuru','Vidyaniketan PU College',1500,1500],
+ byas:['Best students of Bengaluru','YAS National BASE PU College poster',1200,1700],
+ sjeeadv:['JEE Advanced 2026','Results poster',1414,2000],
+ sjeemain:['JEE Main 2026','Results poster',1414,2000],
+ sneet:['NEET 2026','Results poster',1414,2000],
+ rhubballi:['Hubballi and Dharwad toppers','Kannada admissions post',1700,1700],
+ rsahakar:['II PUC 2026, Sahakaranagar','Results banner',2000,1500],
+ rkcet:['Three first ranks','KCET 2026 post',1120,1400],
+ rneet:['Celebrating our future doctors','NEET 2026 post',1080,1350],
+ fbest:['Where talent gets recognised','BEST flyer, Mysuru',1008,1429],
+ fscience:['Fuel your ambition','Foundation flyer, Bannerghatta Road',1008,1429],
+ fdreams:['Dreams into success stories','Admissions flyer',1008,1429],
+ fambition:['Ambition needs foundation','Foundation flyer, Horamavu',1004,1428],
+ fclass10:['What next after class 10?','Career guidance flyer, Manvi',1008,1429],
+ fneet:['Dreaming of becoming a doctor?','Kannada flyer, Raichur',1008,1429],
+ fdharwad:['BASE Dharwad','Campus flyer',1008,1429],
+ fcampus:['Vidyaniketan PU College','Campus flyer, Tumakuru',1008,1429],
+ gmysuru:['Mysuru toppers','Large outdoor banner, in Kannada',2000,667],
+ gbus:['Mysuru city bus','Full bus branding, four panels',1990,1003],
+ gkwiz:['Kwiz Kutumba van','Mobile van branding',1634,1990],
+ gboard:['Seshadripuram BASE PU College','Bus shelter board, Magadi Road',2000,419],
+ gsesh:['Two dreams, one choice','Mobile van branding, Magadi Road',1990,1305],
+ gmanvi:['What next after class 10?','Banner in Kannada, Manvi',2000,1500],
+ oachieved:['Guided right. Worked hard. Achieved big.','2026 toppers banner',2000,750],
+ oera:['Era of dominance','JEE Main 2026 banner',2000,1480],
+ ovidya:['Achievers of 2025-26','Vidyaniketan PU College, Tumakuru',1600,1600],
+ ofound:['Build a strong foundation','Foundation admissions banner, Mysuru',1600,1600],
+ busback:['Mysuru city bus','Rear panel',1500,831],
+ tumakuru:['Tumakuru launch','10 × 10 ft banner',1500,1500],
+ vanT:['Foundation and Olympiads','Mobile van panel, Mysuru',1500,1200],
+ kwizlogo:['Kwiz Kutumba','Event logo',1500,700],
+ dental:['Dental Snap','Logo in three versions',1233,1500],
+ y36:['36 years of excellence','Anniversary mark for BASE',1500,1500],
+ gs:['Grand Slam 33','Gold logo for the achievers’ meet',1500,655,'pad'],
+ mobile:['Mobile House','Shop logo',1500,535]};
+// each inner list is one row; pieces in a row share the same height
+// [id, name, note, rows, hook, colour]
+const S=[
+ ['campaigns','Campaigns','Admissions and events, resized and localised for each centre.',[['door','keyhole','unlock'],['btranscend','btumakuru','byas'],['kwiz','register','onedecision','chosen1']],'One idea.<br>Every centre.','sky'],
+ ['festivals','Festivals and events','Invitations and greetings in English and Kannada.',[['aarambh25','habba','guru'],['puja','rajyotsava','aarambh26']],'Invites that feel<br>like the festival.','claret'],
+ ['results','Results','Posters, banners and social posts announcing exam results.',[['sjeeadv','sjeemain','sneet','rhubballi'],['rsahakar','rkcet','rneet']],'Let the rank<br>be the hero.','wine'],
+ ['flyers','Flyers','Handouts for admissions, tests and new campuses.',[['fbest','fscience','fdreams','fambition'],['fclass10','fneet','fdharwad','fcampus']],'Small paper.<br>Big decision.','paper'],
+ ['branding','Branding','Buses, vans, boards and large banners for colleges and events.',[['gmysuru'],['gbus','gkwiz'],['gboard'],['gsesh','gmanvi']],'Branding that<br>travels.','deep'],
+ ['outdoor','Outdoor','Banners, buses and vans.',[['oachieved'],['busback','tumakuru','vanT'],['oera','ovidya','ofound']],'Read it from<br>across the road.','sky'],
+ ['logos','Logos','Marks for events, anniversaries and shops.',[['kwizlogo','dental','y36'],['gs','mobile']],'Small mark.<br>Long memory.','white']];
+const F={
+ countdown:['BGRD Countdown','Stage opener, 1 min 11 s'],deepavali:['Happy Deepavali','Greeting, 24 seconds'],
+ gametime:['Game time','Reel, 15 seconds'],spardha:['Spardha','Sports teaser, 55 seconds'],
+ campus:['Vyaasa BASE PU College','Campus film, 1 min 1 s'],invite:['Saarang 7.0','Animated invitation, 24 seconds'],
+ best:['BEST','Scholarship test teaser, 31 seconds'],
+ years36:['36 years of BASE','Anniversary film, 59 seconds'],jeeadv:['JEE Advanced results','Results reel, 48 seconds'],
+ jeemain:['JEE Main results','Results reel, 28 seconds'],repeaters:['NEET Repeaters','Teaser, 1 minute'],
+ rpu:['RPU Sir','Stage introduction, 22 seconds'],womens:['Women’s Day','Photo slideshow, 1 min 19 s']};
+const img=(k,lazy=1)=>'<img src="img/'+k+'.webp" width="'+W[k][2]+'" height="'+W[k][3]+'" alt="'+W[k][0]+', '+W[k][1]+'"'+(lazy?' loading="lazy"':'')+'>';
+const still=matchMedia('(prefers-reduced-motion:reduce)');
+const view=$('view');
+
+/* one poster at a time. The number is where the camera looks first, from 0 at the top to 1 at the bottom */
+const LOOK={rajyotsava:.3,kwiz:.2,chosen1:.5,puja:.42,rkcet:.24,guru:.34,register:.5,habba:.34},hi=Object.keys(LOOK),n=hi.length,film=$('film'),LEN=4400;
+let p=0,paused=false,inside=false,seen=true,x0=null,moved=false,clock=null;
+const GLIDE='cubic-bezier(.65,0,.15,1)',LAND='cubic-bezier(.2,.8,.2,1)';
+const run2=(el,frames,delay,duration,easing)=>still.matches?null:el.animate(frames,{delay,duration,easing,fill:'both'});
+const bars=$('bars');bars.innerHTML=hi.map((k,i)=>'<button type="button" data-m="'+i+'" aria-label="'+W[k][0]+', '+W[k][1]+'"><i></i></button>').join('');
+const play=to=>{p=(to+n)%n;const k=hi[p],sc=document.createElement('div'),old=[...film.children],small=innerWidth<=700;clock?.cancel();
+ sc.className='shot';sc.style.visibility='hidden';
+ sc.innerHTML='<div class="words"><h2><span class="m"><b>'+W[k][0]+'</b></span></h2><p><span class="m"><b>'+W[k][1]+'</b></span></p></div><button type="button" class="poster" data-p="'+p+'" aria-label="Open '+W[k][0]+' full size">'+img(k,0)+'</button>';
+ film.append(sc);old.forEach(o=>o.setAttribute('inert',''));
+ const start=()=>{if(film.lastChild!==sc)return;sc.style.visibility='';
+  const po=sc.querySelector('.poster'),b=sc.querySelectorAll('.m>b'),y=LOOK[k],big=small?1.7:1.75;po.style.transformOrigin='50% '+y*100+'%';
+  // the last poster lifts away as the new one is uncovered over it
+  old.forEach((o,i)=>{if(i<old.length-1)return o.remove();const q=o.querySelector('.poster');o.querySelectorAll('.m>b').forEach(e=>run2(e,[{transform:'none'},{transform:'translateY(-115%)'}],0,550,GLIDE));const a=run2(q,[{transform:'none',opacity:1},{transform:'translateY(-7%)',opacity:0}],0,650,GLIDE);a?a.finished.then(()=>o.remove(),()=>{}):o.remove()});
+  run2(po,[{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0)'}],200,750,GLIDE);
+  run2(po,[{transform:'translateY(3.5%) scale('+big+')',easing:'linear'},{transform:'translateY(-2%) scale('+(big-.04)+')',offset:.55,easing:'cubic-bezier(.6,0,.1,1)'},{transform:'none'}],200,1950,'linear');
+  b.forEach((e,i)=>run2(e,[{transform:'translateY(115%)'},{transform:'none'}],(small?1500:550)+i*90,750,LAND));
+  [...bars.children].forEach((e,i)=>{e.classList.toggle('past',i<p||(still.matches&&i===p));e.setAttribute('aria-current',i===p)});
+  $('l0').classList.toggle('on',p%2===0);$('l1').classList.toggle('on',p%2===1);
+  if(!still.matches){clock=bars.children[p].firstChild.animate([{transform:'scaleX(0)'},{transform:'none'}],{duration:LEN,fill:'both'});clock.onfinish=()=>play(p+1)}hold()};
+ sc.querySelector('img').decode().catch(()=>{}).then(start);new Image().src='img/'+hi[(p+1)%n]+'.webp'};
+// pausing freezes the shot exactly where it is
+let held=false;const hold=()=>{const h=paused||inside||!seen||view.open||document.hidden;held=h;[...film.getAnimations({subtree:true}),clock].forEach(a=>{if(a&&a.playState!=='finished'&&a.playState!=='idle')h?a.pause():a.playState==='paused'&&a.play()})};
+setInterval(()=>{const h=paused||inside||!seen||view.open||document.hidden;if(h!==held)hold()},150);
+play(0);
+$('show').addEventListener('focusin',e=>{inside=e.target.matches('.poster:focus-visible')});$('show').addEventListener('focusout',()=>{inside=false});
+new IntersectionObserver(a=>{seen=a[0].isIntersecting},{threshold:.25}).observe(film);
+film.onpointerdown=e=>{x0=e.clientX;moved=false};film.onpointercancel=()=>{x0=null};
+const step2=d=>{if(paused)$('motion').click();play(p+d)};
+film.onpointerup=e=>{if(x0!==null&&Math.abs(e.clientX-x0)>40){moved=true;step2(e.clientX<x0?1:-1)}x0=null};
+$('left').onclick=()=>step2(-1);$('right').onclick=()=>step2(1);
+$('show').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();step2(d)}};
+$('motion').onclick=()=>{paused=!paused;$('motion').textContent=paused?'Play':'Pause'};
+
+/* the tools make the portrait: pencil, then a watercolour wash, then the photo itself, all with soft
+   brushes that hatch along the hair, face and shirt. About 4 seconds, then the tools drift into orbit */
+const ring=$('me3'),tools=[...ring.querySelectorAll('.tool')],photo=$('photo'),sheet=$('paint'),cx=sheet.getContext('2d'),CW=900,CH=789;
+const pic=n=>Object.assign(new Image(),{src:'img/naresh-'+n+'.webp'}),pencil=pic('pencil'),wash=pic('wash');
+const layer=()=>Object.assign(document.createElement('canvas'),{width:CW,height:CH}),tmp=layer();
+const clamp=v=>Math.max(0,Math.min(1,v)),ease=v=>v<.5?4*v*v*v:1-Math.pow(-2*v+2,3)/2,mix=(a,b,k)=>a+(b-a)*k;
+// one soft round brush, stamped along each path
+const tip=(()=>{const c=Object.assign(document.createElement('canvas'),{width:128,height:128}),g=c.getContext('2d'),r=g.createRadialGradient(64,64,0,64,64,64);r.addColorStop(0,'#000c');r.addColorStop(.45,'#0007');r.addColorStop(1,'#0000');g.fillStyle=r;g.fillRect(0,0,128,128);return c})();
+// what each tool draws: three points down the middle of an area, and how wide it hatches
+const area=[[[330,70],[330,250],[385,470],50],[[40,770],[170,600],[320,500],62],[[210,770],[300,650],[350,520],62],[[440,520],[470,660],[490,775],62],[[460,170],[455,320],[455,480],62],[[290,100],[440,30],[600,110],46],[[830,770],[760,610],[620,500],62],[[590,150],[590,310],[545,470],50],[[660,770],[640,650],[590,530],62]];
+const spot=(i,u,k)=>{const j=Math.min(2,Math.floor(u*3)),[a,b,c,w]=area[(i+j*4+k*2)%9],v=1-u,x=v*v*a[0]+2*v*u*b[0]+u*u*c[0],y=v*v*a[1]+2*v*u*b[1]+u*u*c[1],tx=2*v*(b[0]-a[0])+2*u*(c[0]-b[0]),ty=2*v*(b[1]-a[1])+2*u*(c[1]-b[1]),l=Math.hypot(tx,ty)||1,s=Math.sin(u*25+i)*w;
+ return [x-ty/l*s,y+tx/l*s]};
+// [picture, starts, ends, brush size]; passes overlap, so one melts into the next
+const passes=[[pencil,0,1500,190],[wash,1150,2550,215],[photo,2100,3500,200]].map(q=>({pic:q[0],a:q[1],b:q[2],d:q[3],mask:layer(),u:0}));
+const DONE=3500,END=4300;
+let geo,run=0,ang=.35,prev=0,near=true;
+const measure=()=>{const r=ring.getBoundingClientRect(),f=$('fig').getBoundingClientRect();geo={w:r.width,h:r.height,x:f.left-r.left-r.width/2,y:f.top-r.top-r.height/2,k:f.width/CW,t:tools[0].offsetWidth}};
+const orbitAt=i=>{const a=ang+i*2*Math.PI/tools.length,y=Math.sin(a),rx=Math.min(geo.w/2-geo.t*.55,geo.h*.74);return {x:Math.cos(a)*rx,y:geo.h*.14+y*geo.h*.27,k:.86+.2*y,r:Math.cos(a)*9,z:y>0?60+Math.round(y*9):20+Math.round(y*9)}};
+const put=(i,o)=>{tools[i].style.transform='translate('+o.x.toFixed(1)+'px,'+o.y.toFixed(1)+'px) rotate('+o.r.toFixed(1)+'deg) scale('+o.k.toFixed(3)+')';tools[i].style.zIndex=o.z};
+const orbit=()=>tools.forEach((_,i)=>put(i,orbitAt(i)));
+const lay=q=>{const t=tmp.getContext('2d');t.globalCompositeOperation='copy';t.drawImage(q.mask,0,0);t.globalCompositeOperation='source-in';t.drawImage(q.pic,0,0,CW,CH);cx.drawImage(tmp,0,0)};
+let t0=0,pos=[];const disc=ring.querySelector('.disc');
+const finish=()=>{run=0;ring.classList.remove('building');photo.style.opacity='';disc.style.opacity=disc.style.scale=''};
+const build=()=>{measure();run=1;t0=0;pos=[];ring.classList.add('building');photo.style.opacity=0;passes.forEach(q=>{q.u=0;const c=q.mask.getContext('2d');c.globalAlpha=1;c.clearRect(0,0,CW,CH)})};
+const draw=now=>{t0||=now;const t=now-t0;if(t>=END){finish();orbit();return}
+ const d=ease(clamp(t/1100));disc.style.opacity=d;disc.style.scale=.9+.1*d;
+ let lead=passes[0];
+ for(const q of passes){if(t<q.a)continue;const u=clamp((t-q.a)/(q.b-q.a));if(t<q.b-250||q===passes[2])lead=q;
+  const c=q.mask.getContext('2d');
+  if(u>q.u){for(let i=0;i<9;i++)for(let j=1;j<=4;j++){const [x,y]=spot(i,mix(q.u,u,j/4),passes.indexOf(q));c.drawImage(tip,x-q.d/2,y-q.d/2,q.d,q.d)}q.u=u}
+  // whatever the brush missed fades in softly
+  if(u>.55){c.globalAlpha=(u-.55)*.16;c.fillRect(0,0,CW,CH);c.globalAlpha=1}}
+ cx.clearRect(0,0,CW,CH);passes.forEach(q=>{if(t>=q.a)lay(q)});
+ photo.style.opacity=clamp((t-DONE+350)/600);
+ const out=ease(clamp((t-DONE)/(END-DONE)));
+ tools.forEach((_,i)=>{const [x,y]=spot(i,clamp((t-lead.a)/(lead.b-lead.a)),passes.indexOf(lead)),o=orbitAt(i),w={x:geo.x+x*geo.k+geo.t*.22,y:geo.y+y*geo.k-geo.t*.22};
+  const p=pos[i]||={x:o.x,y:o.y};p.x+=(w.x-p.x)*.15;p.y+=(w.y-p.y)*.15;
+  put(i,{x:mix(p.x,o.x,out),y:mix(p.y,o.y,out),k:mix(.62,o.k,Math.max(out,1-clamp(t/400))),r:mix(Math.sin(t/160+i)*6,o.r,out),z:out>.6?o.z:60})})};
+const loop=now=>{const dt=Math.min(50,now-prev);prev=now;
+ if(near&&!view.open){if(run){ang+=dt*.00024;draw(now)}else if(!paused&&!still.matches&&!ring.classList.contains('building')){ang+=dt*.00024;orbit()}}
+ requestAnimationFrame(loop)};
+measure();orbit();new ResizeObserver(()=>{measure();if(!run)orbit()}).observe(ring);
+new IntersectionObserver(a=>{near=a[0].isIntersecting}).observe(ring);
+$('again').onclick=build;
+if(still.matches)$('again').hidden=true;
+else{ring.classList.add('building');photo.style.opacity=0;Promise.all([photo,pencil,wash].map(m=>m.decode())).then(build,finish)}
+requestAnimationFrame(loop);
+
+/* work */
+const jumps=[...S,['root','Magazine'],['brochures','Brochures']];
+$('jump').innerHTML='<strong>Work, 2025 to 2026</strong>'+jumps.map(s=>'<a href="#'+s[0]+'">'+s[1]+'</a>').join('');
+$('sets').innerHTML=S.map(s=>'<section class="set band c-'+s[5]+'" id="'+s[0]+'"><div class="wrap"><div class="head"><h2>'+s[4]+'</h2><div><h3>'+s[1]+'</h3><p>'+s[2]+'</p></div></div>'+s[3].map(r=>'<div class="just">'+r.map(k=>{const a=W[k][2]/W[k][3];return '<figure style="flex:'+(a*10).toFixed(2)+' 1 '+Math.round(a*150)+'px"><button type="button" class="zoom art '+(W[k][4]||'')+'" data-k="'+k+'">'+img(k)+'</button><figcaption><b>'+W[k][0]+'</b>'+W[k][1]+'</figcaption></figure>'}).join('')+'</div>').join('')+'</div></section>').join('');
+// light up the chip for the section being read
+const chips=[...$('jump').querySelectorAll('a')];let tick=0,was='';
+const spy=()=>{tick=0;let on='';for(const s of jumps){const el=$(s[0]);if(el&&el.getBoundingClientRect().top<innerHeight*.45)on=s[0]}
+ if(on==='root'&&$('brochures').getBoundingClientRect().top<innerHeight*.45)on='brochures';
+ if($('about').getBoundingClientRect().top<innerHeight*.45)on='';
+ const j=$('jump');if(!on&&was){j.scrollTo({left:0})}
+ for(const c of chips){const is=c.hash==='#'+on;if(is&&on!==was){const r=c.getBoundingClientRect(),q=j.getBoundingClientRect();j.scrollTo({left:j.scrollLeft+r.left-q.left-(q.width-r.width)/2,behavior:still.matches?'auto':'smooth'})}c.setAttribute('aria-current',is)}was=on};
+addEventListener('scroll',()=>{if(!tick)tick=requestAnimationFrame(spy)},{passive:true});
+
+/* films */
+$('list').innerHTML=Object.keys(F).map(k=>'<button type="button" data-v="'+k+'"><img src="img/v-'+k+'.webp" alt="" loading="lazy"><b>'+F[k][0]+'</b><small>'+F[k][1]+'</small></button>').join('');
+const P=$('player');
+const load=(k,play)=>{P.poster='img/v-'+k+'.webp';P.src='video/'+k+'.mp4';$('screen').style.setProperty('--bg','url("img/v-'+k+'.webp")');const im=new Image();im.onload=()=>{if(P.getAttribute('src')==='video/'+k+'.mp4')$('screen').style.setProperty('--ar',im.width+'/'+im.height)};im.src=P.getAttribute('poster');$('now').innerHTML=F[k][0]+' <span>'+F[k][1]+'</span>';
+ for(const b of $('list').children)b.setAttribute('aria-current',b.dataset.v===k);
+ if(play){P.play().catch(()=>{});P.scrollIntoView({block:'nearest'})}};
+load('countdown',false);
+const slide=d=>$('list').scrollBy({left:d*$('list').clientWidth*.8,behavior:still.matches?'auto':'smooth'});
+$('rl').onclick=()=>slide(-1);$('rr').onclick=()=>slide(1);
+
+/* documents */
+// other side of each flyer
+const B={fbest:'fbest-2',fscience:'fscience-2',fdreams:'fdreams-2',fambition:'fambition-1',fclass10:'fclass10-2',fneet:'fneet-2',fdharwad:'fdharwad-1'};
+// document pages: [title, note, page numbers, width, height]
+const D={
+ root:['The Root 2.0','Annual magazine, 2024-25',[1,3,4,11,13,14,19,24,41,42,53,67,78,87,105,114],1004,1414],
+ info:['Information Brochure','IIT JEE, NEET, KCET and PUC, 2027-28',[1,2,3,4,5,8,10,16],1008,1429],
+ fsnt:['Foundation brochure','Science and technology, classes 8 to 10',[1,2,3,8],1008,1429],
+ neet:['NEET Residential','Residential programme, Thataguni',[1,2,3,4,5,8],1002,1420]};
+const pg=(d,n,alt)=>'<img src="doc/'+d+'-'+n+'.webp" width="'+D[d][3]+'" height="'+D[d][4]+'" alt="'+alt+'" loading="lazy">';
+$('peek').innerHTML=[14,42,105,114].map((n,i)=>pg('root',n,['Timeline page','Science feature page','Map of India page','Event photo collage page'][i])).join('');
+$('covers').innerHTML=['info','fsnt','neet'].map(d=>'<figure><button type="button" class="zoom art" data-d="'+d+'" aria-label="Read pages from '+D[d][0]+'">'+pg(d,1,D[d][0]+' cover')+'</button><figcaption><b>'+D[d][0]+'</b>'+D[d][1]+'<br><button class="btn" type="button" data-d="'+d+'">Read '+D[d][2].length+' pages</button></figcaption></figure>').join('');
+
+/* flipbook: two pages open on wide screens, one at a time on phones */
+const bk=$('book'),pp=D.root[2],T=pp.length,narrow=matchMedia('(max-width:700px)');let leaves=[],at2=0,touched=false;
+const pageImg=i=>'<img data-src="doc/root-'+pp[i]+'.webp" width="1004" height="1414" alt="The Root 2.0, page '+(i+1)+' of '+T+'" draggable="false">';
+const stack=()=>leaves.forEach((l,i)=>{l.style.zIndex=i<at2?i+1:leaves.length-i});
+const paper=()=>{const one=narrow.matches,L=leaves.length;
+ leaves.forEach((l,i)=>{l.classList.toggle('over',i<at2);l.setAttribute('aria-hidden',one?i!==at2:i!==at2&&i!==at2-1);
+  if(Math.abs(i-at2)<3)l.querySelectorAll('[data-src]').forEach(m=>{m.src=m.dataset.src;m.removeAttribute('data-src')})});
+ bk.classList.toggle('shut',at2===0);bk.classList.toggle('done',!one&&at2===L);
+ $('pn').textContent=at2===0?'Cover':one?'Page '+(at2+1)+' of '+T:at2===L?'Page '+T+' of '+T:'Pages '+2*at2+' and '+(2*at2+1)+' of '+T;
+ $('pb').disabled=at2===0;$('pf').disabled=at2===(one?L-1:L)};
+const bind=()=>{const one=narrow.matches;bk.classList.toggle('one',one);at2=0;
+ bk.innerHTML=Array.from({length:one?T:T/2},(_,i)=>'<div class="leaf"><div class="face1">'+pageImg(one?i:2*i)+'</div>'+(one?'':'<div class="face1 back">'+pageImg(2*i+1)+'</div>')+'</div>').join('');
+ leaves=[...bk.children];leaves.forEach(l=>l.addEventListener('transitionend',e=>{if(e.target===l&&e.propertyName==='transform')stack()}));stack();paper()};
+const turn=d=>{const to=at2+d;if(to<0||to>(narrow.matches?leaves.length-1:leaves.length))return;const l=leaves[d>0?at2:to];at2=to;stack();l.style.zIndex=99;paper();if(still.matches)stack()};
+bind();narrow.addEventListener('change',bind);
+const flip=d=>{touched=true;turn(d)};
+$('pb').onclick=()=>flip(-1);$('pf').onclick=()=>flip(1);
+bk.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();flip(d)}};
+let bx=null;bk.onpointerdown=e=>{bx=e.clientX};bk.onpointercancel=()=>{bx=null};
+bk.onpointerup=e=>{if(bx===null)return;const m=e.clientX-bx,r=bk.getBoundingClientRect();bx=null;
+ flip(Math.abs(m)>30?(m<0?1:-1):at2===0||e.clientX>r.left+r.width*(narrow.matches?.35:.5)?1:-1)};
+// open the cover once, as an invitation
+const inv=new IntersectionObserver(a=>{if(a[0].isIntersecting){inv.disconnect();if(!still.matches)setTimeout(()=>{if(!touched)turn(1)},700)}},{threshold:.6});inv.observe(bk);
+
+/* rows rise as they arrive; the bus and van drive in */
+if(!still.matches){const rows=[...document.querySelectorAll('#sets .just')];
+ const io=new IntersectionObserver(a=>a.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('pre');io.unobserve(e.target)}}),{rootMargin:'0px 0px -12% 0px'});
+ rows.forEach(r=>{[...r.children].forEach((f,i)=>f.style.setProperty('--i',i));if(r.querySelector('[data-k=gbus]'))r.classList.add('drive');
+  if(r.getBoundingClientRect().top>innerHeight)r.classList.add('pre');io.observe(r);
+  r.addEventListener('focusin',()=>r.classList.remove('pre'))})}
+
+/* full size viewer */
+let set=[],at=0;
+const size=()=>$('stage').style.setProperty('--fit',Math.max(200,$('stage').clientHeight-8)+'px');
+const big=on=>{$('stage').classList.toggle('big',on);$('zoom').textContent=on?'Fit page':'Zoom in'};
+const fit=()=>{big(false);$('stage').scrollTop=0;requestAnimationFrame(()=>{size();$('stage').scrollTop=0})};
+const zoom=()=>{const s=$('stage'),r=s.scrollTop/s.scrollHeight;big(!s.classList.contains('big'));s.scrollTop=r*s.scrollHeight};
+$('zoom').onclick=zoom;$('stage').onclick=e=>{if(e.target.tagName==='IMG')zoom()};addEventListener('resize',size);
+const show=()=>{const k=set[at];$('cap').textContent=W[k][0]+', '+W[k][1]+(B[k]?', 2 sides':'');$('stage').innerHTML=img(k,0)+(B[k]?'<img src="img/'+B[k]+'.webp" width="1008" height="1429" alt="'+W[k][0]+', other side">':'');fit()};
+const step=d=>{if(set.length>1){at=(at+d+set.length)%set.length;show()}};
+const open=(list,i)=>{set=list;at=i;$('steps').hidden=set.length<2;P.pause();view.showModal();show();size();$('stage').scrollTop=0};
+document.addEventListener('click',e=>{const v=e.target.closest('[data-v]');
+ if(v)load(v.dataset.v,true);
+ const g=e.target.closest('[data-m]');if(g){if(paused)$('motion').click();play(+g.dataset.m)}
+ const c=e.target.closest('[data-p]');if(c&&!moved)open(hi,+c.dataset.p);
+ const m=e.target.closest('[data-d]');
+ if(m){const d=m.dataset.d;set=[];$('steps').hidden=true;P.pause();$('cap').textContent=D[d][0]+', '+D[d][2].length+' selected pages';$('stage').innerHTML=D[d][2].map((n,i)=>pg(d,n,D[d][0]+', page '+(i+1)+' of '+D[d][2].length)).join('');view.showModal();fit();size();$('stage').scrollTop=0}
+ const z=e.target.closest('[data-k]');
+ if(z){const s=z.closest('.set'),list=S.find(x=>x[0]===s.id)[3].flat();open(list,list.indexOf(z.dataset.k))}});
+view.onclose=()=>{if(!view.open)$('stage').replaceChildren()};
+$('close').onclick=()=>view.close();$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+view.onkeydown=e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('rohit46447@gmail.com');$('copied').textContent='Copied'}catch{$('copied').textContent='Copying is blocked here. Select the address above.'}};
+spy();
+}
+</script>
+<script>
+// load the 3D toy after everything else
+addEventListener('load',()=>setTimeout(()=>import('./toy/toy.js').catch(()=>{}),600));
+</script>
+</body>
+</html>
