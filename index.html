@@ -67,24 +67,21 @@ h1 .l b{font-weight:inherit}
 h1 .on{color:var(--accent)}
 .pitch{font-size:clamp(18px,1.4vw,20px);line-height:1.45;max-width:31em;margin-top:22px}
 .pitch .acts{margin-top:20px}
-/* one poster, one camera move: close on the detail, glide, pull back to the whole design */
-.film{position:relative;height:clamp(480px,76vh,720px);overflow:hidden;touch-action:pan-y;user-select:none}
-.shot{position:absolute;inset:0;max-width:1500px;margin:auto;padding-inline:var(--gut)}
-.shot .words{position:absolute;left:var(--gut);top:50%;width:min(38%,560px);transform:translateY(-50%)}
-.shot h2{font-size:clamp(40px,5.6vw,88px);line-height:1}
-.shot .m{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
-.shot .m>b{display:block;font-weight:inherit}
-.shot p{margin-top:18px;font-size:clamp(17px,1.4vw,20px)}
-.poster{position:absolute;left:74%;top:50%;height:84%;aspect-ratio:4/5;translate:-50% -50%;padding:0;border:0;background:none;cursor:zoom-in}
+/* a wheel of posters. It turns one place at a time and its lower half runs behind the next section */
+.reelhead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding-top:clamp(28px,4.4vh,48px);position:relative;z-index:2}
+#which{min-height:3.6em;line-height:1.3;font-size:18px}
+#which b{display:block;font-family:var(--disp);font-weight:700;font-size:clamp(26px,3.2vw,46px);letter-spacing:-.03em;line-height:1.1;margin-bottom:6px}
+.round9{--w:clamp(250px,min(26vw,42vh),390px);--R:calc(var(--w)*2.16);position:relative;height:calc(var(--w)*1.25 + clamp(56px,9vh,96px));margin-top:clamp(14px,2.4vh,26px);overflow:hidden;touch-action:pan-y;user-select:none;cursor:grab}
+.round9.drag{cursor:grabbing}
+.wheel{position:absolute;left:50%;top:calc(var(--w)*.625 + 12px + var(--R));width:0;height:0;transform:rotate(var(--turn,0deg));transition:transform 1.15s cubic-bezier(.6,0,.15,1)}
+.drag .wheel{transition:none}
+.poster{position:absolute;left:calc(var(--w)/-2);top:calc(var(--w)*-.625);width:var(--w);aspect-ratio:4/5;padding:0;border:0;background:none;cursor:pointer;opacity:.12;transform:rotate(var(--a)) translateY(calc(var(--R)*-1)) scale(.86);transition:opacity .9s,transform 1.15s cubic-bezier(.6,0,.15,1)}
+.poster.beside{opacity:.38}.poster.beside:hover{opacity:.6}
+.poster[aria-current=true]{opacity:1;cursor:zoom-in;transform:rotate(var(--a)) translateY(calc(var(--R)*-1))}
 .poster img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
-.bars{display:flex;gap:8px;flex:1;max-width:520px}
-.bars button{flex:1;height:44px;padding:0;border:0;background:none;position:relative}
-.bars button::before,.bars i{content:"";position:absolute;left:0;top:21px;height:2px;width:100%;background:#260a1433}
-.bars i{background:var(--ink);transform:scaleX(0);transform-origin:0 50%}
-.bars button:hover::before{background:#260a1488}.bars .past i{transform:none}
-#show .round,#show #motion{color:var(--ink);border-color:#260a1455}
+#show .round,#show #motion{color:var(--ink);border-color:#260a1470}
 #show .round:hover,#show #motion:hover{background:var(--ink);border-color:var(--ink);color:#fff}
-.under{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:14px}
+.films{position:relative;z-index:1}
 .ctl{display:flex;gap:10px}
 #motion{justify-self:end;min-height:48px;min-width:84px;padding:2px 16px;border:2px solid #fff7;border-radius:6px;background:none;color:#fff;font-weight:600}
 #motion:hover{background:#fff;color:var(--ink)}
@@ -229,10 +226,7 @@ dialog #steps[hidden]{display:none}
 @media(max-width:700px){
  .intro{gap:0 16px}.intro .pitch{display:contents}.intro .pitch p{font-size:17px;line-height:1.4;align-self:center}.intro .acts{grid-column:1/-1}
  .contact .wrap{grid-template-columns:minmax(0,1fr)}
- .film{height:min(156vw,660px)}
- .shot .words{top:26px;width:auto;right:var(--gut);transform:none}.shot h2{font-size:9.4vw}.shot p{margin-top:8px}
- .poster{left:50%;top:auto;bottom:0;height:70%;translate:-50% 0}
- .bars{gap:5px}
+ .round9{--w:min(64vw,300px)}.reelhead{align-items:flex-start;flex-direction:column;gap:12px}#which{min-height:0}#which b{font-size:26px}
 }
 @media(min-width:701px){footer .wrap>span:first-child{margin-left:52px}}
 @media(max-width:900px){
@@ -276,11 +270,9 @@ dialog #steps[hidden]{display:none}
   <div class="me3" id="me3"><div class="disc"></div><div class="fig" id="fig"><img src="img/naresh-natural.webp" id="photo" width="1200" height="1052" alt="Naresh Kumar N, smiling, in tinted glasses and a checked shirt"><canvas id="paint" width="900" height="789" aria-hidden="true"></canvas></div><button type="button" class="round" id="again" aria-label="Draw the portrait again"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.500 10a6.500 6.500 0 1 1-2-4.700M16.500 2v4.500H12"/></svg></button><span class="tool " aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 6.5 12.5 9 18h6l2.500-5.500L12 3Zm0 0v8.200M9 21h6"/><circle cx="12" cy="13" r="1.700"/></svg></span><span class="tool c" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M6 3v16l4.300-4 2.700 6 2.700-1.200-2.700-5.800H19L6 3Z"/></svg></span><span class="tool " aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 2v15h15M2 7h15v15"/></svg></span><span class="tool w" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 7V4.500h14V7M12 4.500v15M9 19.500h6"/></svg></span><span class="tool " aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m13 6 5 5M15.500 8.500 18.800 5.200a2 2 0 0 0-2.900-2.900L12.500 5.600M14 7l-9 9-1.500 4.500L8 19l9-9"/></svg></span><span class="tool c" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18C4 9 20 15 20 6M4 18h9M20 6h-9"/><path class="f" d="M2 16h4v4H2zM18 4h4v4h-4z"/><circle class="f" cx="13.500" cy="18" r="1.600"/><circle class="f" cx="10.500" cy="6" r="1.600"/></svg></span><span class="tool w" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3zM3 9h18M3 15h18M7 5v4M12 5v4M17 5v4M7 15v4M12 15v4M17 15v4"/></svg></span><span class="tool " aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="2.800"/><circle cx="6" cy="18" r="2.800"/><path d="M8.300 7.700 20 17M8.300 16.300 20 7"/></svg></span><span class="tool c" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h6v13a3 3 0 0 1-6 0V4ZM10 8.500l4-4 4.300 4.300-9.100 9.200M14.500 13H20v6.500H7M4 9h6"/></svg></span></div>
  </div>
  <div id="show" role="group" aria-label="Highlights">
-  <div class="film" id="film"></div>
-  <div class="wrap under">
-   <div class="ctl"><button type="button" class="round" id="left" aria-label="Previous post"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3 6 10l7 7"/></svg></button><button type="button" class="round" id="right" aria-label="Next post"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 3 7 7-7 7"/></svg></button></div>
-   <div class="bars" id="bars"></div>
-   <button type="button" id="motion">Pause</button></div>
+  <div class="wrap reelhead"><p id="which" aria-live="off"></p>
+   <div class="ctl"><button type="button" class="round" id="left" aria-label="Previous post"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="M13 3 6 10l7 7"/></svg></button><button type="button" class="round" id="right" aria-label="Next post"><svg class="i" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 3 7 7-7 7"/></svg></button><button type="button" id="motion">Pause</button></div></div>
+  <div class="round9" id="ring9"><div class="wheel" id="wheel"></div></div>
  </div>
 </section>
 
@@ -414,38 +406,28 @@ const img=(k,lazy=1)=>'<img src="img/'+k+'.webp" width="'+W[k][2]+'" height="'+W
 const still=matchMedia('(prefers-reduced-motion:reduce)');
 const view=$('view');
 
-/* one poster at a time. The number is where the camera looks first, from 0 at the top to 1 at the bottom */
-const LOOK={rajyotsava:.3,kwiz:.2,chosen1:.5,puja:.42,rkcet:.24,guru:.34,register:.5,habba:.34},hi=Object.keys(LOOK),n=hi.length,film=$('film'),LEN=4400;
-let p=0,paused=false,inside=false,seen=true,x0=null,moved=false,clock=null;
-const GLIDE='cubic-bezier(.65,0,.15,1)',LAND='cubic-bezier(.2,.8,.2,1)';
-const run2=(el,frames,delay,duration,easing)=>still.matches?null:el.animate(frames,{delay,duration,easing,fill:'both'});
-const bars=$('bars');bars.innerHTML=hi.map((k,i)=>'<button type="button" data-m="'+i+'" aria-label="'+W[k][0]+', '+W[k][1]+'"><i></i></button>').join('');
-const play=to=>{p=(to+n)%n;const k=hi[p],sc=document.createElement('div'),old=[...film.children],small=innerWidth<=700;clock?.cancel();
- sc.className='shot';sc.style.visibility='hidden';
- sc.innerHTML='<div class="words"><h2><span class="m"><b>'+W[k][0]+'</b></span></h2><p><span class="m"><b>'+W[k][1]+'</b></span></p></div><button type="button" class="poster" data-p="'+p+'" aria-label="Open '+W[k][0]+' full size">'+img(k,0)+'</button>';
- film.append(sc);old.forEach(o=>o.setAttribute('inert',''));
- const start=()=>{if(film.lastChild!==sc)return;sc.style.visibility='';
-  const po=sc.querySelector('.poster'),b=sc.querySelectorAll('.m>b'),y=LOOK[k],big=small?1.7:1.75;po.style.transformOrigin='50% '+y*100+'%';
-  // the last poster lifts away as the new one is uncovered over it
-  old.forEach((o,i)=>{if(i<old.length-1)return o.remove();const q=o.querySelector('.poster');o.querySelectorAll('.m>b').forEach(e=>run2(e,[{transform:'none'},{transform:'translateY(-115%)'}],0,550,GLIDE));const a=run2(q,[{transform:'none',opacity:1},{transform:'translateY(-7%)',opacity:0}],0,650,GLIDE);a?a.finished.then(()=>o.remove(),()=>{}):o.remove()});
-  run2(po,[{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0)'}],200,750,GLIDE);
-  run2(po,[{transform:'translateY(3.5%) scale('+big+')',easing:'linear'},{transform:'translateY(-2%) scale('+(big-.04)+')',offset:.55,easing:'cubic-bezier(.6,0,.1,1)'},{transform:'none'}],200,1950,'linear');
-  b.forEach((e,i)=>run2(e,[{transform:'translateY(115%)'},{transform:'none'}],(small?1500:550)+i*90,750,LAND));
-  [...bars.children].forEach((e,i)=>{e.classList.toggle('past',i<p||(still.matches&&i===p));e.setAttribute('aria-current',i===p)});
-  $('l0').classList.toggle('on',p%2===0);$('l1').classList.toggle('on',p%2===1);
-  if(!still.matches){clock=bars.children[p].firstChild.animate([{transform:'scaleX(0)'},{transform:'none'}],{duration:LEN,fill:'both'});clock.onfinish=()=>play(p+1)}hold()};
- sc.querySelector('img').decode().catch(()=>{}).then(start);new Image().src='img/'+hi[(p+1)%n]+'.webp'};
-// pausing freezes the shot exactly where it is
-let held=false;const hold=()=>{const h=paused||inside||!seen||view.open||document.hidden;held=h;[...film.getAnimations({subtree:true}),clock].forEach(a=>{if(a&&a.playState!=='finished'&&a.playState!=='idle')h?a.pause():a.playState==='paused'&&a.play()})};
-setInterval(()=>{const h=paused||inside||!seen||view.open||document.hidden;if(h!==held)hold()},150);
-play(0);
+/* poster wheel: the posts sit round a circle and it turns by one place at a time */
+const hi=['rajyotsava','kwiz','chosen1','puja','rkcet','guru','register','habba','rneet','onedecision','unlock'],n=hi.length,GAP=360/n,ring9=$('ring9'),wheel=$('wheel');
+wheel.innerHTML=hi.map((k,i)=>'<button type="button" class="poster" data-p="'+i+'" style="--a:'+(i*GAP).toFixed(3)+'deg" aria-label="'+W[k][0]+', '+W[k][1]+'">'+img(k,0)+'</button>').join('');
+// p counts on without wrapping, so the wheel never spins back to the start
+let p=0,paused=false,hover=false,inside=false,seen=true,x0=null,moved=false,last=performance.now();
+const at9=()=>((p%n)+n)%n;
+const go9=to=>{p=to;last=performance.now();const c=at9(),k=hi[c];wheel.style.setProperty('--turn',(-p*GAP).toFixed(3)+'deg');
+ [...wheel.children].forEach((b,i)=>{const d=Math.min((i-c+n)%n,(c-i+n)%n);b.setAttribute('aria-current',d===0);b.classList.toggle('beside',d===1);b.tabIndex=d===0?0:-1;b.toggleAttribute('aria-hidden',d>1)});
+ $('which').innerHTML='<b>'+W[k][0]+'</b>'+W[k][1];$('l0').classList.toggle('on',c%2===0);$('l1').classList.toggle('on',c%2===1)};
+go9(0);
+setInterval(()=>{if(!(paused||hover||inside||x0!==null||!seen||view.open||document.hidden||still.matches)&&performance.now()-last>3000)go9(p+1)},150);
+ring9.onpointerenter=e=>{if(e.pointerType==='mouse')hover=true};ring9.onpointerleave=()=>{hover=false};
 $('show').addEventListener('focusin',e=>{inside=e.target.matches('.poster:focus-visible')});$('show').addEventListener('focusout',()=>{inside=false});
-new IntersectionObserver(a=>{seen=a[0].isIntersecting},{threshold:.25}).observe(film);
-film.onpointerdown=e=>{x0=e.clientX;moved=false};film.onpointercancel=()=>{x0=null};
-const step2=d=>{if(paused)$('motion').click();play(p+d)};
-film.onpointerup=e=>{if(x0!==null&&Math.abs(e.clientX-x0)>40){moved=true;step2(e.clientX<x0?1:-1)}x0=null};
-$('left').onclick=()=>step2(-1);$('right').onclick=()=>step2(1);
-$('show').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();step2(d)}};
+new IntersectionObserver(a=>{seen=a[0].isIntersecting},{threshold:.25}).observe(ring9);
+// dragging or swiping turns the wheel by hand
+const reach=()=>wheel.firstChild.offsetWidth*1.17;
+ring9.onpointerdown=e=>{if(e.button)return;x0=e.clientX;moved=false};
+addEventListener('pointermove',e=>{if(x0===null)return;const d=e.clientX-x0;if(Math.abs(d)>8){moved=true;ring9.classList.add('drag');wheel.style.setProperty('--turn',(-p*GAP+d/reach()*GAP).toFixed(3)+'deg')}});
+const drop9=e=>{if(x0===null)return;const d=e.clientX-x0;x0=null;ring9.classList.remove('drag');if(moved)go9(p-(Math.abs(d)>40?Math.sign(d)*Math.max(1,Math.round(Math.abs(d)/reach())):0))};
+addEventListener('pointerup',drop9);addEventListener('pointercancel',()=>{if(x0!==null){x0=null;ring9.classList.remove('drag');go9(p)}});
+$('left').onclick=()=>go9(p-1);$('right').onclick=()=>go9(p+1);
+$('show').onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();const f=e.target.closest('.poster');go9(p+d);if(f)wheel.children[at9()].focus({preventScroll:true})}};
 $('motion').onclick=()=>{paused=!paused;$('motion').textContent=paused?'Play':'Pause'};
 
 /* the tools make the portrait: pencil, then a watercolour wash, then the photo itself, all with soft
@@ -575,8 +557,7 @@ const step=d=>{if(set.length>1){at=(at+d+set.length)%set.length;show()}};
 const open=(list,i)=>{set=list;at=i;$('steps').hidden=set.length<2;P.pause();view.showModal();show();size();$('stage').scrollTop=0};
 document.addEventListener('click',e=>{const v=e.target.closest('[data-v]');
  if(v)load(v.dataset.v,true);
- const g=e.target.closest('[data-m]');if(g){if(paused)$('motion').click();play(+g.dataset.m)}
- const c=e.target.closest('[data-p]');if(c&&!moved)open(hi,+c.dataset.p);
+ const c=e.target.closest('[data-p]');if(c&&!moved){let d=(+c.dataset.p-at9()+n)%n;if(d>n/2)d-=n;d?go9(p+d):open(hi,at9())}
  const m=e.target.closest('[data-d]');
  if(m){const d=m.dataset.d;set=[];$('steps').hidden=true;P.pause();$('cap').textContent=D[d][0]+', '+D[d][2].length+' selected pages';$('stage').innerHTML=D[d][2].map((n,i)=>pg(d,n,D[d][0]+', page '+(i+1)+' of '+D[d][2].length)).join('');view.showModal();fit();size();$('stage').scrollTop=0}
  const z=e.target.closest('[data-k]');
