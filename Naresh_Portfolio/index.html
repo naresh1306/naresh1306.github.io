@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <title>Naresh Kumar N, graphic designer</title>
-<meta name="description" content="Portfolio of Naresh Kumar N, senior graphic designer and video editor in Bangalore: campaigns, magazines, outdoor branding, logos and films.">
+<meta name="description" content="Portfolio of Naresh Kumar N, senior graphic designer and video editor in Bangalore: campaigns, magazines, outdoor branding and films.">
 <meta property="og:title" content="Naresh Kumar N, graphic designer">
-<meta property="og:description" content="Portfolio of Naresh Kumar N, senior graphic designer and video editor in Bangalore: campaigns, magazines, outdoor branding, logos and films.">
+<meta property="og:description" content="Portfolio of Naresh Kumar N, senior graphic designer and video editor in Bangalore: campaigns, magazines, outdoor branding and films.">
 <link rel="icon" href="img/portrait-crop.webp">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="fonts.css">
@@ -389,21 +389,17 @@ const W={
 // each inner list is one row; pieces in a row share the same height
 // [id, name, note, rows, hook, colour]
 const S=[
- ['campaigns','Campaigns','Admissions and events, resized and localised for each centre.',[['door','keyhole','unlock'],['btranscend','btumakuru','byas'],['kwiz','register','onedecision','chosen1']],'One idea.<br>Every centre.','sky'],
- ['festivals','Festivals and events','Invitations and greetings in English and Kannada.',[['aarambh25','habba','guru'],['puja','rajyotsava','aarambh26']],'Invites that feel<br>like the festival.','claret'],
- ['results','Results','Posters, banners and social posts announcing exam results.',[['sjeeadv','sjeemain','sneet','rhubballi'],['rsahakar','rkcet','rneet']],'Let the rank<br>be the hero.','wine'],
- ['flyers','Flyers','Handouts for admissions, tests and new campuses.',[['fbest','fscience','fdreams','fambition'],['fclass10','fneet','fdharwad','fcampus']],'Small paper.<br>Big decision.','paper'],
- ['branding','Branding','Buses, vans, boards and large banners for colleges and events.',[['gmysuru'],['gbus','gkwiz'],['gboard'],['gsesh','gmanvi']],'Branding that<br>travels.','deep'],
- ['outdoor','Outdoor','Banners, buses and vans.',[['oachieved'],['busback','tumakuru','vanT'],['oera','ovidya','ofound']],'Read it from<br>across the road.','sky'],
- ['logos','Logos','Marks for events, anniversaries and shops.',[['kwizlogo','dental','y36'],['gs','mobile']],'Small mark.<br>Long memory.','white']];
+ ['campaigns','Campaigns','Admissions and events, resized and localised for each centre.',[['door','keyhole','unlock'],['onedecision','chosen1','kwiz']],'One idea.<br>Every centre.','sky'],
+ ['results','Results','Posters, banners and social posts announcing exam results.',[['sjeeadv','rkcet','rneet']],'Let the rank<br>be the hero.','wine'],
+ ['flyers','Flyers','Handouts for admissions, tests and new campuses.',[['fbest','fscience','fdreams','fneet']],'Small paper.<br>Big decision.','paper'],
+ ['branding','Outdoor and branding','Buses, vans and large banners for colleges and events.',[['gmysuru'],['gbus','vanT'],['oachieved']],'Branding that<br>travels.','claret']];
 const F={
- countdown:['BGRD Countdown','Stage opener, 1 min 11 s'],deepavali:['Happy Deepavali','Greeting, 24 seconds'],
- gametime:['Game time','Reel, 15 seconds'],spardha:['Spardha','Sports teaser, 55 seconds'],
- campus:['Vyaasa BASE PU College','Campus film, 1 min 1 s'],invite:['Saarang 7.0','Animated invitation, 24 seconds'],
- best:['BEST','Scholarship test teaser, 31 seconds'],
- years36:['36 years of BASE','Anniversary film, 59 seconds'],jeeadv:['JEE Advanced results','Results reel, 48 seconds'],
- jeemain:['JEE Main results','Results reel, 28 seconds'],repeaters:['NEET Repeaters','Teaser, 1 minute'],
- rpu:['RPU Sir','Stage introduction, 22 seconds'],womens:['Women’s Day','Photo slideshow, 1 min 19 s']};
+ countdown:['BGRD Countdown','Stage opener, 1 min 11 s'],
+ years36:['36 years of BASE','Anniversary film, 59 seconds'],
+ campus:['Vyaasa BASE PU College','Campus film, 1 min 1 s'],
+ spardha:['Spardha','Sports teaser, 55 seconds'],
+ jeeadv:['JEE Advanced results','Results reel, 48 seconds'],
+ invite:['Saarang 7.0','Animated invitation, 24 seconds']};
 const img=(k,lazy=1)=>'<img src="img/'+k+'.webp" width="'+W[k][2]+'" height="'+W[k][3]+'" alt="'+W[k][0]+', '+W[k][1]+'"'+(lazy?' loading="lazy"':'')+'>';
 const still=matchMedia('(prefers-reduced-motion:reduce)');
 const view=$('view');
@@ -505,6 +501,8 @@ const load=(k,play)=>{P.poster='img/v-'+k+'.webp';P.src='video/'+k+'.mp4';$('scr
 load('countdown',false);
 const slide=d=>$('list').scrollBy({left:d*$('list').clientWidth*.8,behavior:still.matches?'auto':'smooth'});
 $('rl').onclick=()=>slide(-1);$('rr').onclick=()=>slide(1);
+// no arrows when every film already fits
+new ResizeObserver(()=>{const l=$('list'),v=l.scrollWidth>l.clientWidth+4?'':'hidden';$('rl').style.visibility=$('rr').style.visibility=v}).observe($('list'));
 
 /* documents */
 // other side of each flyer
