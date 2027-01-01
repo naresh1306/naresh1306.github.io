@@ -4,7 +4,7 @@ Portfolio website. Open `index.html` through a web server, or publish it with Gi
 
 ## Films
 
-The `video` folder needs these files:
+The `video` folder holds these films:
 
 - `best.mp4` : BEST
 - `campus.mp4` : Vyaasa BASE PU College
