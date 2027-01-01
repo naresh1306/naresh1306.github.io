@@ -1,10 +1,12 @@
 # Naresh Kumar N, graphic designer
 
-Portfolio website. Open `index.html` through a web server, or publish it with GitHub Pages (Settings, Pages, Deploy from a branch, main, / root).
+Portfolio website: https://naresh1306.github.io/Naresh_Portfolio/
+
+The site is in the `Naresh_Portfolio` folder; the `index.html` outside it only forwards the old link. Open `index.html` through a web server, or publish it with GitHub Pages (Settings, Pages, Deploy from a branch, main, / root).
 
 ## Films
 
-The `video` folder holds these films:
+The `Naresh_Portfolio/video` folder holds these films:
 
 - `best.mp4` : BEST
 - `campus.mp4` : Vyaasa BASE PU College
